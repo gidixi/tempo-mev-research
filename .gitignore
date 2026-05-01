@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs and runtime
+*.log
+logs/
+*.pid
+
+# Local-only data (do not commit accidentally)
+data/recon-*.jsonl
+data/tuning-private.jsonl
+*.local.json
+*.local.md
+
+# Reports generated locally
+docs/recon-*.md
+report-*.md
